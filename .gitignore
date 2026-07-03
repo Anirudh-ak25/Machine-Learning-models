@@ -1,0 +1,6 @@
+**/data/
+**/*.zip
+**/*.tar.gz
+**/__pycache__/
+**/.ipynb_checkpoints/
+.git/
